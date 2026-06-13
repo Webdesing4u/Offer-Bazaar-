@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root {
+  --ob-bg: #e8f5e9;
+  --ob-bg-soft: #f1f8e9;
+  --ob-bg-card: #e8f5e9;
+  --ob-border: #d4a373;
+  --ob-border-light: #e8c9a0;
+  --ob-red: #dc2626;
+  --ob-red-dark: #b91c1c;
+  --ob-black: #000000;
+  --ob-blue: #2196F3;
+  --ob-green: #059669;
+}
+
+body {
+  background: var(--ob-bg);
+  font-family: 'Hind Siliguri', 'Noto Sans Bengali', 'Inter', system-ui, sans-serif;
+}
+
+.btn-red {
+  background: var(--ob-red);
+  color: #fff;
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+.btn-red:hover {
+  background: var(--ob-red-dark);
+  transform: translateY(-1px);
+}
+
+.btn-black {
+  background: var(--ob-black);
+  color: #fff;
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+.btn-black:hover {
+  background: #1f1f1f;
+  transform: translateY(-1px);
+}
+
+.btn-green {
+  background: var(--ob-green);
+  color: #fff;
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+.btn-green:hover { background: #047857; }
+
+.card-product {
+  background: var(--ob-bg-card);
+  border: 2px solid var(--ob-border);
+  border-radius: 0.85rem;
+  transition: all 0.25s;
+}
+.card-product:hover {
+  border-color: var(--ob-red);
+  box-shadow: 0 4px 12px rgba(220,38,38,0.12);
+  transform: translateY(-2px);
+}
+
+.card-category {
+  background: var(--ob-bg-card);
+  border: 2px solid var(--ob-border);
+  border-radius: 0.85rem;
+  transition: all 0.25s;
+}
+.card-category:hover {
+  border-color: var(--ob-red);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.badge-sale {
+  background: #fff;
+  color: #111;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.3rem 0.7rem;
+  border-radius: 9999px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  border: 2px solid var(--ob-border-light);
+}
+
+.trust-card {
+  background: #fff;
+  border: 2px solid var(--ob-border-light);
+  border-radius: 0.85rem;
+}
+
+/* Hide scrollbar */
+.ob-scroll::-webkit-scrollbar { width: 6px; }
+.ob-scroll::-webkit-scrollbar-thumb { background: var(--ob-border); border-radius: 9999px; }
+
+@keyframes ob-spin { to { transform: rotate(360deg); } }
+.ob-spinner {
+  display: inline-block; width: 16px; height: 16px;
+  border: 2px solid rgba(255,255,255,0.4); border-top-color: #fff;
+  border-radius: 50%; animation: ob-spin 0.7s linear infinite;
+  vertical-align: middle;
+}
+
+/* Hide arrows on number inputs */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+input[type=number] { -moz-appearance: textfield; }

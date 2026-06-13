@@ -1,0 +1,65 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "palette": [
+        { "slug": "rose",   "color": "#f43f5e", "name": "Rose" },
+        { "slug": "pink",   "color": "#ec4899", "name": "Pink" },
+        { "slug": "orange", "color": "#f97316", "name": "Orange" },
+        { "slug": "amber",  "color": "#f59e0b", "name": "Amber" },
+        { "slug": "ink",    "color": "#0f172a", "name": "Ink" },
+        { "slug": "gray",   "color": "#64748b", "name": "Gray" },
+        { "slug": "light",  "color": "#f8fafc", "name": "Light" },
+        { "slug": "white",  "color": "#ffffff", "name": "White" }
+      ],
+      "gradients": [
+        { "slug": "primary", "gradient": "linear-gradient(135deg,#f43f5e 0%,#ec4899 50%,#f97316 100%)", "name": "Brand Primary" },
+        { "slug": "rose",    "gradient": "linear-gradient(135deg,#f43f5e 0%,#ec4899 100%)", "name": "Rose to Pink" },
+        { "slug": "warm",    "gradient": "linear-gradient(135deg,#f59e0b 0%,#f97316 100%)", "name": "Warm" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "'Inter','Hind Siliguri','Noto Sans Bengali',sans-serif",
+          "slug": "body",
+          "name": "Inter + Bengali"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small",  "size": "0.875rem", "name": "Small" },
+        { "slug": "medium", "size": "1rem",     "name": "Medium" },
+        { "slug": "large",  "size": "1.5rem",   "name": "Large" },
+        { "slug": "xlarge", "size": "2.4rem",   "name": "Extra Large" }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "em", "rem", "%", "vw"]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#f8fafc",
+      "text": "#0f172a"
+    },
+    "typography": {
+      "fontFamily": "'Inter','Hind Siliguri','Noto Sans Bengali',sans-serif",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "link": {
+        "color": { "text": "#f43f5e" }
+      },
+      "button": {
+        "color": { "background": "#f43f5e", "text": "#ffffff" },
+        "border": { "radius": "9999px" }
+      }
+    }
+  }
+}
